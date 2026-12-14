@@ -12,7 +12,11 @@
   <nav class="navbar fixed-top bg-transparent">
     <div class="container">
       <div class="row w-100 align-items-center">
-        <div class="col-md-5 d-flex justify-content-start">
+        <div class="col-12 d-flex d-lg-none justify-content-between align-items-center">
+          <a class="navbar-brand logo fw-bold" href="#">TS42<span class="text-accent">a</span></a>
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target=".site-nav" aria-controls="siteNavLinks siteNavSocial" aria-expanded="false" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="col-lg-5 collapse d-lg-flex justify-content-start site-nav" id="siteNavLinks">
           <ul class="navbar-nav flex-row mb-0 gap-4">
             <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
@@ -21,12 +25,11 @@
             <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
           </ul>
         </div>
-        <div class="col-md-2 text-center">
+        <div class="col-lg-2 text-center d-none d-lg-block">
           <a class="navbar-brand logo fw-bold" href="#">TS42<span class="text-accent">a</span></a>
         </div>
-        <div class="col-md-5 d-flex justify-content-end align-items-center gap-4 social-icons">
+        <div class="col-lg-5 collapse d-lg-flex justify-content-end align-items-center gap-4 social-icons site-nav" id="siteNavSocial">
           <a href="https://github.com/ts42a" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-twitter fa-lg"></i></a>
           <a href="https://www.linkedin.com/in/tonmoy42a/" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
         </div>
       </div>
@@ -42,13 +45,16 @@
           <img src="/src/img/WhatsApp Image 2025-05-14 at 03.26.37_58ca82be.jpg"
                class="img-fluid rounded shadow-lg" alt="Tonmoy Sarker">
         </div>
-        <div class="col-md-8 p-5">
+        <div class="col-md-8 p-4 p-md-5">
           <p>Hello! I’m <strong>Tonmoy Sarker</strong>, a Computer Science graduate from the University of Wollongong (Artificial Intelligence and Big Data, completed November 2026). I love turning ideas into reality—whether through code, clever algorithms, or creative side projects.</p>
           <p>My journey so far:</p>
           <ul>
+            <li>Led the backend of Sphere Care, a six-person industry capstone with Med.Sphere, and designed most of its 32-table PostgreSQL schema.</li>
+            <li>Published a research preprint on predicting when UAV visual localisation succeeds, tested on 59,796 attempts across seven regions.</li>
+            <li>Building Gathsy, a personal AI agent that arranges real-world plans by negotiating with other users’ agents.</li>
             <li>Built two full-stack web applications: a 334 Service Marketplace and Easy Booking event platform.</li>
-            <li>Completed internships in web development, proposal writing, and data management.</li>
-            <li>Certified in RSA, Machine Learning A–Z, and Web Development.</li>
+            <li>Interned as a web designer at 10 Minute School, and work part-time as a Landside Operations Controller at Sydney Airport.</li>
+            <li>Certified in Building with the Claude API (Anthropic), Machine Learning A–Z, Web Development and RSA.</li>
           </ul>
           <p>I’m passionate about:</p>
           <div class="d-flex flex-wrap gap-3">
@@ -78,7 +84,22 @@
     <div class="container">
       <h3 class="mb-3">Work Experience</h3>
       <div class="row gy-4">
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-3">
+          <h5>Sydney Airport</h5>
+          <p class="small text-muted">Landside Operations Controller (July 2024–Present, part-time)</p>
+          <ul>
+            <li>Coordinate kerbside traffic across terminals</li>
+            <li>Use live traffic-camera monitoring to manage congestion at peak times</li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <h5>10 Minute School</h5>
+          <p class="small text-muted">Web Designer Intern (2022)</p>
+          <ul>
+            <li>Worked on the team building the website landing page</li>
+          </ul>
+        </div>
+        <div class="col-md-6 col-lg-3">
           <h5>Freelance Developer</h5>
           <p class="small text-muted">Full-Stack Freelancer (Feb 2024–Present)</p>
           <ul>
@@ -87,16 +108,7 @@
             <li>Collaborated with clients to gather requirements and deliver tailored solutions</li>
           </ul>
         </div>
-        <div class="col-md-4">
-          <h5>NAB</h5>
-          <p class="small text-muted">Data Management Intern (Summer 2024)</p>
-          <ul>
-            <li>Assisted with migrating legacy databases to cloud infrastructure</li>
-            <li>Developed Python scripts for data validation and cleanup</li>
-            <li>Supported data governance and documentation initiatives</li>
-          </ul>
-        </div>
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-3">
           <h5>UOW Mars Rover Team</h5>
           <p class="small text-muted">Lead Programmer (2024–Present)</p>
           <ul>
@@ -109,44 +121,27 @@
     </div>
   </section>
 
-  <!-- Internships -->
-  <section id="internships" class="py-5 bg-light">
-    <div class="container">
-      <h3 class="mb-3">Internships</h3>
-      <div class="row gy-4">
-        <div class="col-md-4">
-          <h5>Web Dev Intern</h5>
-          <p class="small text-muted">10 Minutes School (Summer 2022)</p>
-          <ul>
-            <li>Built responsive landing pages using HTML, CSS &amp; Bootstrap</li>
-            <li>Optimized page load speed and SEO best practices</li>
-          </ul>
-        </div>
-        <div class="col-md-4">
-          <h5>Proposal Intern</h5>
-          <p class="small text-muted">Innovate Solutions (2023)</p>
-          <ul>
-            <li>Drafted technical proposals and client presentations</li>
-            <li>Conducted market research to support business bids</li>
-          </ul>
-        </div>
-        <div class="col-md-4">
-          <h5>Data Management Intern</h5>
-          <p class="small text-muted">NAB (Summer 2024)</p>
-          <ul>
-            <li>Assisted in migrating legacy databases to cloud platforms</li>
-            <li>Developed scripts for data validation and cleanup</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Projects & Passions -->
-  <section id="projects" class="py-5">
+  <section id="projects" class="py-5 bg-light">
     <div class="container">
       <h3 class="mb-3">Projects &amp; Passions</h3>
       <div class="row gy-4">
+        <div class="col-md-6">
+          <h5>Sphere Care, AI Aged-Care Platform</h5>
+          <p>Backend lead in a six-person industry capstone. I connected FastAPI and PostgreSQL services with web, mobile and AI components, built role-based access and audit logging, and set up Docker Compose and GitHub Actions to run automated tests.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>UAV Visual Localisation Research</h5>
+          <p>Independent research preprint testing whether satellite-map features predict when a visual localiser succeeds. Smaller map crops raised correct fixes in one region from 11.2% to 43.9%.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Gathsy</h5>
+          <p>A personal AI agent that arranges real-world plans by negotiating with other users’ agents through typed messages. Every plan needs approval from each person in it. FastAPI, React, TypeScript and PostgreSQL.</p>
+        </div>
+        <div class="col-md-6">
+          <h5>tinyLM</h5>
+          <p>A small transformer language model written from scratch in PyTorch, starting with a byte-pair-encoding tokenizer, without Hugging Face libraries.</p>
+        </div>
         <div class="col-md-6">
           <h5>334 Service Marketplace</h5>
           <p>A full-stack web app connecting consumers with on-demand home services. I led the frontend design with Bootstrap and integrated a Flask backend for bookings & reviews.</p>
@@ -168,7 +163,7 @@
   </section>
 
   <!-- Motivation & Hobbies -->
-  <section id="motivation" class="py-5 bg-light">
+  <section id="motivation" class="py-5">
     <div class="container">
       <h3 class="mb-3">Motivation &amp; Hobbies</h3>
       <p>I thrive on solving real-world problems and learning new technologies. My curiosity drives me to explore machine learning algorithms, hackathon challenges, and creative side projects.</p>
@@ -185,7 +180,7 @@
   <!-- Footer -->
   <footer class="py-3 text-center bg-dark text-white">
     <div class="container">
-      <small>© 2025 Tonmoy Sarker. All rights reserved.</small>
+      <small>© 2026 Tonmoy Sarker. All rights reserved.</small>
     </div>
   </footer>
 
